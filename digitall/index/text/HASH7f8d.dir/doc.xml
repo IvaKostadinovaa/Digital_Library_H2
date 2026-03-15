@@ -1,0 +1,48 @@
+<Doc xmlns:gs2="http://www.greenstone.org/gs2" file="HASH7f8d.dir\doc.xml"  gs2:docOID="HASH7f8de50df39142c672c9e1" gs2:mode="add">
+
+<Sec  gs2:docOID="HASH7f8de50df39142c672c9e1" gs2:mode="add">
+
+
+
+
+
+
+
+
+ 
+</Sec>
+
+<Sec  gs2:docOID="HASH7f8de50df39142c672c9e1.1" gs2:mode="add">
+
+
+&lt;div id=&quot;page1&quot;&gt;
+
+&lt;div style=&quot;position: relative; height: 396px; width: 612px;&quot;&gt;&lt;style type=&quot;text/css&quot;&gt;
+
+.txt { white-space:nowrap; }
+
+.p1f0 { font-family:sans-serif; font-weight:normal; font-style:normal; }
+
+.p1f1 { font-family:sans-serif; font-weight:normal; font-style:normal; }
+
+.p1f2 { font-family:sans-serif; font-weight:normal; font-style:normal; }
+
+.p1f3 { font-family:sans-serif; font-weight:normal; font-style:normal; }
+
+&lt;/style&gt;
+
+&lt;img class=&quot;background&quot; height=&quot;396&quot; id=&quot;background1&quot; src=&quot;_httpdocimg_/page1.png&quot; style=&quot;position:absolute; left:0px; top:0px;&quot; width=&quot;612&quot;&gt;
+
+&lt;div class=&quot;txt&quot; style=&quot;position:absolute; left:100px; top:278px;&quot;&gt;&lt;span class=&quot;p1f2&quot; style=&quot;font-size:24px;vertical-align:baseline;color:rgba(0,0,0,1);&quot;&gt;HelloWorld&lt;/span&gt;&lt;/div&gt;
+
+&lt;/div&gt;
+
+&lt;/div&gt;
+
+
+
+ 
+</Sec>
+
+
+</Doc>

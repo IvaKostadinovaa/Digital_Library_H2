@@ -1,0 +1,28 @@
+s
+************** Import  Started **************
+The file metadata.xml is being processed by MetadataXMLPlugin.
+The file pdf\metadata.xml is being processed by MetadataXMLPlugin.
+The file C:\Program Files\Greenstone3\web\sites\localsite\collect\digitall\tmp\1773533704\Early_Life_mk_1.7.html is being processed by HTMLPlugin.
+The file C:\Program Files\Greenstone3\web\sites\localsite\collect\digitall\tmp\1773533706\Simple PDF 2.0 file.html is being processed by HTMLPlugin.
+The file C:\Program Files\Greenstone3\web\sites\localsite\collect\digitall\tmp\1773533708\early_life_mk _1.4.html is being processed by HTMLPlugin.
+The file C:\Program Files\Greenstone3\web\sites\localsite\collect\digitall\tmp\1773533710\marriage_and_family_1.4.html is being processed by HTMLPlugin.
+The file C:\Program Files\Greenstone3\web\sites\localsite\collect\digitall\tmp\1773533712\marriage_and_family_1.7.html is being processed by HTMLPlugin.
+The file C:\Program Files\Greenstone3\web\sites\localsite\collect\digitall\tmp\1773533714\politics_queen_1.7.html is being processed by HTMLPlugin.
+The file C:\Program Files\Greenstone3\web\sites\localsite\collect\digitall\tmp\1773533715\queen_death_mk_1.7.html is being processed by HTMLPlugin.
+The file C:\Program Files\Greenstone3\web\sites\localsite\collect\digitall\tmp\1773533717\reign_and_coronation_1.7.html is being processed by HTMLPlugin.
+The file word\metadata.xml is being processed by MetadataXMLPlugin.
+The file C:\Program Files\Greenstone3\web\sites\localsite\collect\digitall\tmp\1773533719\Early_Life_of_Queen_Elizabeth_word.html is being processed by HTMLPlugin.
+The file C:\Program Files\Greenstone3\web\sites\localsite\collect\digitall\tmp\1773533722\Reign_and_coronation_word.html is being processed by HTMLPlugin.
+The file C:\Program Files\Greenstone3\web\sites\localsite\collect\digitall\tmp\1773533724\marriage_and_family_word.html is being processed by HTMLPlugin.
+The file C:\Program Files\Greenstone3\web\sites\localsite\collect\digitall\tmp\1773533727\politics_word.html is being processed by HTMLPlugin.
+The file C:\Program Files\Greenstone3\web\sites\localsite\collect\digitall\tmp\1773533730\queen_death_word.html is being processed by HTMLPlugin.
+************** Import Finished **************
+13 documents were considered for processing:
+    13 documents were processed and included in the collection.
+
+************** Build  Started **************
+Creating an index based on text;dc.Title,ex.dc.Title,Title;dc.Creator,Creator;dc.Date,Date;dc.Language,Language;dc.Format,Format;Source;...
+Creating an index based on text;dc.Title,ex.dc.Title,Title;dc.Creator,Creator;dc.Date,Date;dc.Language,Language;dc.Format,Format;Source;...
+Creating information database...
+Creating auxiliary files and tidying up...
+************** Build Finished **************
